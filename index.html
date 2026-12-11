@@ -14,41 +14,41 @@
     <!-- Header -->
     <header class="bg-success text-white text-center p-4">
         <h1>FlavorFind</h1>
-        <p>Search for your favourite meals</p>
+        <p>Search for your favourite meals around the world</p>
     </header>
 
     <!-- Main Section -->
-    <main class="container my-4">
+    <main class="container flex-grow-1 py-4">
+        <form id="searchForm" class="card card-body border-0 shadow-sm mb-4">
+            <!-- Search Section -->
+            <div class="row g-3 mb-4">
+                <h3 class="text-center"><b>Explore Your Favourite Dish</b></h3>
+                <h6 class="text-center">Explore a wide collection of recipes from around the world and find inspiration for your next meal</h6> 
 
-        <!-- Search Section -->
-        <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                    <label>Enter Meal Name</label>
+                    <input type="text" id="searchBox" class="form-control" placeholder="Example: Chicken, Fish, Beef">
+                </div>
 
-            <div class="col-md-6">
-                <label>Enter Meal Name</label>
-                <input type="text" id="searchBox" class="form-control" placeholder="Example: Chicken, Fish, Beef">
+                <div class="col-md-4">
+                    <label>How many meals?</label>
+                    <input type="number" id="resultCount" class="form-control" min="1" placeholder="Enter a number">
+                </div>
+
+                <div class="col-md-2 d-flex align-items-end">
+                    <button onclick="connect()" class="btn btn-success w-100"> Search </button>
+                </div>
+
             </div>
+        </form>
 
-            <div class="col-md-4">
-                <label>How many meals?</label>
-                <input type="number" id="resultLimit" class="form-control" min="1" placeholder="Enter a number">
-            </div>
-
-            <div class="col-md-2 d-flex align-items-end">
-                <button onclick="connect()" class="btn btn-success w-100"> Search </button>
-            </div>
-
-        </div>
+        
 
         <!-- Result Information -->
         <p id="resultInfo" class="text-center"></p>
 
         <!-- Display Meals -->
         <div id="displayArea" class="row g-4">
-        </div>
-
-        <!-- Show All Button -->
-        <div class="text-center my-4">
-            <button id="showAllBtn" onclick="showAll()" class="btn btn-success" style="display: none;"> SHOW ALL </button>
         </div>
 
     </main>
